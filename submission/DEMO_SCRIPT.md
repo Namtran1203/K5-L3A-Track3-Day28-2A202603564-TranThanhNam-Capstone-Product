@@ -35,4 +35,4 @@ python run.py slice --mshv 2A202603564
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-https://drive.google.com/file/d/backup-demo-d28-2A202603564/view (cập nhật link video quay thực tế trước khi nộp LMS)
+- Video dự phòng (52 giây, 1280×720 H.264, quay live nhịp 2 & nhịp 3): https://github.com/Namtran1203/K5-L3A-Track3-Day28-2A202603564-TranThanhNam-Capstone-Product/blob/nop-d28/submission/demo_backup_2A202603564.mp4
